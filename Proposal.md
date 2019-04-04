@@ -3,6 +3,7 @@
 # 1. The title
 
 # 2. Member information & Role
+<img id= "member role" src="https://user-images.githubusercontent.com/44569994/55540398-e3331080-56fd-11e9-80ed-f2826372a564.png" width="60%">
 
 # 3. Brief description
 
