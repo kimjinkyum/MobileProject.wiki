@@ -26,7 +26,8 @@ People who want to share memories.
 1. Make diary<br><br>
 
  2. Edit diary
-
+<br><br>
+<img id="edit" src="https://user-images.githubusercontent.com/44569994/55553152-65313280-571a-11e9-9fd9-b4eafb27ed77.png" height="40%" width="40%"><br><br>
 ####  3) Use diary
 
 ## 6. Key features.
