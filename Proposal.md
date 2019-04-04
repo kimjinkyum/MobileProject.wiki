@@ -14,14 +14,14 @@ People who want to share memories.
 
 * User must sign up to use this app.
 (register info: name, id, password)
-<img id="login form" src="https://user-images.githubusercontent.com/44569994/55551893-d7a01380-5716-11e9-949c-7fbd58aa3cf9.png" height="20%" width="20%" >
+<img id="login form" src="https://user-images.githubusercontent.com/44569994/55551893-d7a01380-5716-11e9-949c-7fbd58aa3cf9.png" height="40%" width="40%" >
 
 ####  2) Main 
 * After user login, this UI appear.
 * User can `make diary` by pushing add button which is located at bottom. 
 * User can `edit diary` name or delete by pushing edit button which is located at top on the right side
 
-<img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="20%" width="20%"><br><br>
+<img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="40%" width="40%"><br><br>
 
 ##### 1. Make diary<br><br>
 
