@@ -1,3 +1,3 @@
 Welcome to the MobileProejct wiki!
 
-# Proposal
+[Proposal](https://github.com/kimjinkyum/MobileProejct/wiki/Proposal)
