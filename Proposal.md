@@ -3,7 +3,7 @@
 ## 1. The title
 
 ## 2. Member information & Role
-<img id= "member role" src="https://user-images.githubusercontent.com/44569994/55540398-e3331080-56fd-11e9-80ed-f2826372a564.png" width="80%">
+<img id= "member role" src="https://user-images.githubusercontent.com/44569994/55574816-477ac200-5748-11e9-983c-de759449adc3.png" width="80%">
 
 ## 3. Brief description
 Our application can save, share pictures with not only personal but also with many people by place and time.
@@ -24,6 +24,17 @@ People who want to share memories.
 <img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="40%" width="40%"><br><br>
 
 #### Make diary 
+* user push add button, user _enter diary name_ and _select group or personal._
+<br><br>
+<img id=" make_diary" src="https://user-images.githubusercontent.com/44569994/55575329-99701780-5749-11e9-8a8f-0d538f9a63c3.png" height="40%" width="40%"><br>
+
+* If user select group diary then _pin number_ show up.
+Using this pin number user can _connect other user_ <br><br>
+<img id="make_diary_gruop" src="https://user-images.githubusercontent.com/44569994/55575532-08e60700-574a-11e9-8bfc-0c65b9605f06.png" height="40%" width="40%"><br><br>
+
+* Then diary make is done. 
+
+<img id="done" src="https://user-images.githubusercontent.com/44569994/55575732-93c70180-574a-11e9-8c71-a96a1bea3a0c.png" height="40%" width="40%"><br><br>
 #### Edit diary 
 
 * User can `delete diary` by pushing delete button
