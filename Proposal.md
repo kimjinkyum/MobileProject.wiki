@@ -48,9 +48,8 @@ People who want to share memories.
 
 ## 7. Required technology for implementation
 
-
-1. 안드로이드 EXIF정보 가져오기( ExifInterface 객체 사용)
-2. 안드로이드 EXIF정보를 가져와서 위도, 경도 값으로 주소 얻어오기(Geocoding 클래스 사용),getFromLocation()-> getAddressLine()(국가명, 시, 군, 구, 동 , 번지) 아니면 getSubLocality->구만.
+1. EXIF information(date, latitude, longitude) on photo : use ExifInterface class.
+2. Get address information by using latitude, longitude : use Geocoding class (getFromLocation(), getAddressLine())
 3. DB구축 : 사용자 정보(로그인, 다이어리(권한), 사진 정보)
 4. 네트워크 : 일기 공유를 위한 서버-클라이언트 구조 네트워크 사용  
 자바 소켓 라이브러리 사용
