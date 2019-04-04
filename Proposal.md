@@ -23,11 +23,15 @@ People who want to share memories.
 
 <img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="40%" width="40%"><br><br>
 
-1. Make diary<br><br>
+#### Make diary 
+#### Edit diary 
 
- 2. Edit diary
-<br><br>
+* User can `delete diary` by pushing delete button
+* User can `edit diary name` by pushing edit button
+* User can `finish editing` by pushing confirm button
+
 <img id="edit" src="https://user-images.githubusercontent.com/44569994/55553152-65313280-571a-11e9-9fd9-b4eafb27ed77.png" height="40%" width="40%"><br><br>
+
 ####  3) Use diary
 
 ## 6. Key features.
