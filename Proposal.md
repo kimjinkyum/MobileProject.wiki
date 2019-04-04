@@ -38,10 +38,12 @@ People who want to share memories.
 
 1. Map: When upload pictures in diary , automatically get place pictures is taken then colored that place.  
 
-2. Convenience：Dont have to write the date and place to picture which is taken with place tag on, because it’s writen automatically.
+2. Convenience：You don't have to write the date and place to picture which is taken with place tag on, because it’s written automatically.
 (need to write if It don't have place tag)
 
 3. Share: Can set the number of people to share diary together.
+
+4. Recall : Provides slide show feature to make you look back on your past memories.
 
 
 ## 7. Required technology for implementation
@@ -50,7 +52,8 @@ People who want to share memories.
 1. 안드로이드 EXIF정보 가져오기( ExifInterface 객체 사용)
 2. 안드로이드 EXIF정보를 가져와서 위도, 경도 값으로 주소 얻어오기(Geocoding 클래스 사용),getFromLocation()-> getAddressLine()(국가명, 시, 군, 구, 동 , 번지) 아니면 getSubLocality->구만.
 3. DB구축 : 사용자 정보(로그인, 다이어리(권한), 사진 정보)
-
+4. 네트워크 : 일기 공유를 위한 서버-클라이언트 구조 네트워크 사용  
+자바 소켓 라이브러리 사용
 
 
 
