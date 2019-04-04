@@ -2,7 +2,7 @@
 
 # 1. The title
 
-# 2. Member information
+# 2. Member information & Role
 
 # 3. Brief description
 
@@ -14,6 +14,4 @@
 
 # 7. Required technology for implementation
 
-# 8. Roles of each member
-
-# 9. Timeline
+# 8. Timeline
