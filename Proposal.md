@@ -23,9 +23,9 @@ People who want to share memories.
 
 <img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="40%" width="40%"><br><br>
 
-##### 1. Make diary<br><br>
+1. Make diary<br><br>
 
-##### 2. Edit diary
+ 2. Edit diary
 
 ####  3) Use diary
 
