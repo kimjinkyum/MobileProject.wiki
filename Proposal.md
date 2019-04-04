@@ -1,18 +1,52 @@
 //자세한 디자인이나 구조는 마지막에 보고 바꾸져 멤버 인포가 뒤로가는게 훨 나을거가튼데
 
-# 1. The title
+## 1. The title
 
-# 2. Member information & Role
+## 2. Member information & Role
 <img id= "member role" src="https://user-images.githubusercontent.com/44569994/55540398-e3331080-56fd-11e9-80ed-f2826372a564.png" width="60%">
 
-# 3. Brief description
+## 3. Brief description
+Our application can save, share pictures with not only personal but also with many people by place and time.
+## 4. Target
+People who want to share memories.
+## 5. Contents
+####  1) Register
 
-# 4. Target
+* User must sign up to use this app.
+(register info: name, id, password)
+<img id="login form" src="https://user-images.githubusercontent.com/44569994/55551893-d7a01380-5716-11e9-949c-7fbd58aa3cf9.png" height="20%" width="20%" >
 
-# 5. Contents
+####  2) Main 
+* After user login, this UI appear.
+* User can `make diary` by pushing add button which is located at bottom. 
+* User can `edit diary` name or delete by pushing edit button which is located at top on the right side
 
-# 6. Key features.
+<img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="20%" width="20%"><br><br>
 
-# 7. Required technology for implementation
+##### 1. Make diary<br><br>
 
-# 8. Timeline
+##### 2. Edit diary
+
+####  3) Use diary
+
+## 6. Key features.
+
+1. Map: When upload pictures in diary , automatically get place pictures is taken then colored that place.  
+
+2. Convenience：Dont have to write the date and place to picture which is taken with place tag on, because it’s writen automatically.
+(need to write if It don't have place tag)
+
+3. Share: Can set the number of people to share diary together.
+
+
+## 7. Required technology for implementation
+
+
+1. 안드로이드 EXIF정보 가져오기( ExifInterface 객체 사용)
+2. 안드로이드 EXIF정보를 가져와서 위도, 경도 값으로 주소 얻어오기(Geocoding 클래스 사용),getFromLocation()-> getAddressLine()(국가명, 시, 군, 구, 동 , 번지) 아니면 getSubLocality->구만.
+3. DB구축 : 사용자 정보(로그인, 다이어리(권한), 사진 정보)
+
+
+
+
+## 8. Timeline
