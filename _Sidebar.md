@@ -1,1 +1,1 @@
-# Proposal
+# [proposal](https://github.com/kimjinkyum/MobileProejct/wiki/Proposal)
