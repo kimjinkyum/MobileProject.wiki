@@ -9,7 +9,8 @@
 Our application can save, share pictures with not only personal but also with many people by place and time.
 ## 4. Target
 People who want to share memories.
-## 5. Contents
+## 5. [Content](https://github.com/kimjinkyum/MobileProejct/wiki/Content#content)
+Click Content if you want see more 
 ## 6. Key features.
 
 1. Map: When upload pictures in diary , automatically get place pictures is taken then colored that place.  
