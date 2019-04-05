@@ -7,9 +7,11 @@ width="80%">
 <img id= "member role" src="https://user-images.githubusercontent.com/44569994/55574816-477ac200-5748-11e9-983c-de759449adc3.png" width="80%">
 
 ## 3. Brief description
-Our application can save, share pictures and diary. You can keep them as private ones, or share them with other people.  
-And the diary works with a map, making you easily scan where you have been before and what happened.  
-This program also helps you to easily write your diary by automatically gathering metadata from the pictures.  
+Our application can save, share pictures and diary. 
+<br>You can keep them as _private ones_, or _share them with other people_.  
+<br>
+And the diary works with a map, making you _easily scan where_ you have been before and what happened.  
+This program also helps you to easily write your diary by _automatically gathering metadata_ from the pictures.  
 
 ## 4. Target
 * People who want to write diary, keeping trace of their life.  
