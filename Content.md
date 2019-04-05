@@ -39,14 +39,15 @@ Using this pin number user can _connect other user_ <br><br>
 
 <img id="add diary" src="https://user-images.githubusercontent.com/44569994/55640124-f204ea80-5805-11e9-88d9-acc7cea5f0f7.png" width="40%" height="40%"><br><br>
 
-* User can `upload the picture` by pressing add picture button
+* User can `upload the picture` by pressing adding photo button
 * User can `select the weather` by choosing the weather icon
 * User can `write sentences` on the underline
 
 <img id="take photo" src="https://user-images.githubusercontent.com/44569994/55640306-4ad48300-5806-11e9-8ee5-712b747c453e.png" width="40%" height="40%"><br><br>
 
+* After uploading the photo, the date is written down automatically
+
 <img id="show" src="https://user-images.githubusercontent.com/44569994/55640434-88d1a700-5806-11e9-9b6e-0a869a534f0c.png" width="40%" height="40%"><br><br>
-#### Add photo in diary.<br><br>
 #### Show map 
 <br>
 <img id="map" src="https://user-images.githubusercontent.com/44569994/55605406-5b0d4380-57af-11e9-827e-5569fe61061c.png" width="40%" height="40%">
