@@ -35,3 +35,8 @@ Using this pin number user can _connect other user_ <br><br>
 
 ####  3) Use diary
 
+#### Add photo in diary.<br><br>
+#### Show map 
+<br>
+<img id="map" src="https://user-images.githubusercontent.com/44569994/55605406-5b0d4380-57af-11e9-827e-5569fe61061c.png" width="40%" height="40%">
+
