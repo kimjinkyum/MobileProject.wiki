@@ -12,17 +12,19 @@ People who want to share memories.
 ## 5. [Content](https://github.com/kimjinkyum/MobileProejct/wiki/Content#content)
 Click Content if you want see more 
 ## 6. Key features.
+<img id="key features" src="https://user-images.githubusercontent.com/44569994/55636518-fc22eb00-57fd-11e9-9b05-1113909fc859.png" width="80%">
+<br><br>
 
-1. Map of diary : When you upload pictures in diary, the program automatically identify the picture's metadata and place the picture on the map.  
-//이전:the program automatically get place pictures is taken then colored that place.  
+***
 
-2. Automatic identification of enclosed picture：You don't have to write the date and place of the picture which is taken with place tag on, because this program identifies the metadata of the picture and writes it automatically.  
+1. **Map of diary** : <br>When you upload pictures in diary, the program automatically identify the picture's metadata and mark location on the map.  
+
+2. **Automatic identification of enclosed picture**：<br>You don't have to write the date and place of the picture which is taken with place tag on, because this program identifies the metadata of the picture and writes it automatically.  
 (but you need to write them if it doesn't have any place tag)
 
-3. Diary sharing : You can set the list of people to share diary together.
+3. **Diary sharing** : <br>You can set the list of people to share diary together.
 
-4. (삭제예정?)Recalling : Provides slide show feature to make you look back on your past memories.
-
+4. **Select by user**: <br>You can select to use diary alone or group 
 
 ## 7. Required technology for implementation
 1. Java programming language
