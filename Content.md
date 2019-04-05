@@ -1,5 +1,9 @@
 
 ### Content
+1) Register
+2) Make diary
+3) Use diary
+
 ####  1) Register
 
 * User must sign up to use this app.
