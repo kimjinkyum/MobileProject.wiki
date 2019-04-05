@@ -18,7 +18,7 @@ This program also helps you to easily write your diary by _automatically gatheri
 * People who want to keep or share their memory in diary and pictures.
 * People who want to organize their memory on a map.
 ## 5. [Content](https://github.com/kimjinkyum/MobileProejct/wiki/Content#content)
-Click Content if you want see more 
+Click Content if you want to see more 
 ## 6. Key features
 <img id="key features" src="https://user-images.githubusercontent.com/44569994/55639154-af421300-5803-11e9-8ce3-4b2aed467147.png" width="80%">
 <br><br>
