@@ -21,7 +21,7 @@ This program also helps you to easily write your diary by _automatically gatheri
 Click Content if you want to see more 
 ## 6. [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Key-feature)
 
-## 7. Required technology for implementation
+## 7. [Required technology for implementation](https://github.com/kimjinkyum/MobileProject/wiki/Required-technology)
 
 
 
