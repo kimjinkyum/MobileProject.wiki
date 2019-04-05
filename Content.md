@@ -55,7 +55,9 @@ Using this pin number user can _connect other user_ <br><br>
 
 <img id="show map" src="https://user-images.githubusercontent.com/44596066/55642614-eddbcb80-580b-11e9-8650-2db954983ee7.png" width="40%" height="40%"><br><br>
 
-* It will get the information from the photo and the location will appear on the map.
+* It will get the information from the photo and the location will appear on the map
+* If you click the area, you can see the picture
+
 
 <img id="map" src="https://user-images.githubusercontent.com/44569994/55605406-5b0d4380-57af-11e9-827e-5569fe61061c.png" width="40%" height="40%">
 
