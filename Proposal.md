@@ -22,13 +22,7 @@ Click Content if you want to see more
 ## 6. [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Key-feature)
 
 ## 7. Required technology for implementation
-1. Android programming using Java programming language
-2. XML for UI of the program
-3. EXIF information(date, latitude, longitude) on photo : using ExifInterface class.
-4. Getting address information by using latitude, longitude data : using Geocoding class (getFromLocation(), getAddressLine())
-5. MySQL DB : stores user information (ID, PW, diary, authority, photo information, etc)   
-6. JDBC : for merging Android source code and DB
-7. Network using java socket library for sharing diary (using server-client network)  
+
 
 
 
