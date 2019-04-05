@@ -4,9 +4,9 @@ Click if you go to section.<br>
 
 [1) Register](https://github.com/kimjinkyum/MobileProject/wiki/Content#1-register)<br>
 
-[2) Make diary](https://github.com/kimjinkyum/MobileProject/wiki/Content/_edit#2-make-diary)<br>
+[2) Make diary](https://github.com/kimjinkyum/MobileProject/wiki/Content#2-make-diary)<br>
 
-[3) Use diary](https://github.com/kimjinkyum/MobileProject/wiki/Content/_edit#3-use-diary)<br>
+[3) Use diary](https://github.com/kimjinkyum/MobileProject/wiki/Content#3-use-diary)<br>
 
 ***
 
