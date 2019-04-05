@@ -1,8 +1,15 @@
 
 ### Content
-1) Register
-2) Make diary
-3) Use diary
+Click if you go to section.<br>
+
+[1) Register](https://github.com/kimjinkyum/MobileProject/wiki/Content#1-register)<br>
+
+[2) Make diary](https://github.com/kimjinkyum/MobileProject/wiki/Content/_edit#2-make-diary)<br>
+
+[3) Use diary](https://github.com/kimjinkyum/MobileProject/wiki/Content/_edit#3-use-diary)<br>
+
+***
+
 
 ####  1) Register
 
@@ -10,14 +17,14 @@
 (register info: name, id, password)
 <img id="login form" src="https://user-images.githubusercontent.com/44569994/55551893-d7a01380-5716-11e9-949c-7fbd58aa3cf9.png" height="40%" width="40%" >
 
-####  2) Main 
+####  2) Make diary 
 * After user login, this UI appear.
 * User can `make diary` by pressing add button which is located at bottom. 
 * User can `edit diary` name or delete by pressing edit button which is located at top on the right side
 
 <img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="40%" width="40%"><br><br>
 
-#### Make diary 
+#### add diary 
 * user push add button, user _enter diary name_ and _select group or personal._
 <br><br>
 <img id=" make_diary album" src="https://user-images.githubusercontent.com/44569994/55575329-99701780-5749-11e9-8a8f-0d538f9a63c3.png" height="40%" width="40%"><br>
