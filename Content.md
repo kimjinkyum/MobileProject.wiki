@@ -16,13 +16,13 @@
 #### Make diary 
 * user push add button, user _enter diary name_ and _select group or personal._
 <br><br>
-<img id=" make_diary" src="https://user-images.githubusercontent.com/44569994/55575329-99701780-5749-11e9-8a8f-0d538f9a63c3.png" height="40%" width="40%"><br>
+<img id=" make_diary album" src="https://user-images.githubusercontent.com/44569994/55575329-99701780-5749-11e9-8a8f-0d538f9a63c3.png" height="40%" width="40%"><br>
 
 * If user select group diary then _pin number_ show up.
 Using this pin number user can _connect other user_ <br><br>
 <img id="make_diary_gruop" src="https://user-images.githubusercontent.com/44569994/55575532-08e60700-574a-11e9-8bfc-0c65b9605f06.png" height="40%" width="40%"><br><br>
 
-* Then diary make is done. 
+* Then diary album is done. 
 
 <img id="done" src="https://user-images.githubusercontent.com/44569994/55575732-93c70180-574a-11e9-8c71-a96a1bea3a0c.png" height="40%" width="40%"><br><br>
 #### Edit diary 
