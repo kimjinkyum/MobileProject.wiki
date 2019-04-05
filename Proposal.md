@@ -35,12 +35,12 @@ Click Content if you want see more
 4. **Versatility**: <br>You can use this program to simply keep your precious memory in private using convenient features of this program. However, you can also use this program for sharing your memory with your friends and family.
 
 ## 7. Required technology for implementation
-1. Java programming language
+1. Android programming using Java programming language
 2. XML for UI of the program
 3. EXIF information(date, latitude, longitude) on photo : using ExifInterface class.
 4. Getting address information by using latitude, longitude data : using Geocoding class (getFromLocation(), getAddressLine())
 5. MySQL DB : stores user information (ID, PW, diary, authority, photo information, etc)   
-6. JDBC : for merging java source code and DB
+6. JDBC : for merging Android source code and DB
 7. Network using java socket library for sharing diary (using server-client network)  
 
 
