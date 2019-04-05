@@ -34,7 +34,9 @@ Using this pin number user can _connect other user_ <br><br>
 <img id="edit" src="https://user-images.githubusercontent.com/44569994/55553152-65313280-571a-11e9-9fd9-b4eafb27ed77.png" height="40%" width="40%"><br><br>
 
 ####  3) Use diary
-
+<img id="add diary" src="https://user-images.githubusercontent.com/44569994/55640124-f204ea80-5805-11e9-88d9-acc7cea5f0f7.png" width="40%" height="40%">
+<img id="take photo" src="https://user-images.githubusercontent.com/44569994/55640306-4ad48300-5806-11e9-8ee5-712b747c453e.png" width="40%" height="40%">
+<img id="show" src="https://user-images.githubusercontent.com/44569994/55640434-88d1a700-5806-11e9-9b6e-0a869a534f0c.png" width="40%" height="40%">
 #### Add photo in diary.<br><br>
 #### Show map 
 <br>
