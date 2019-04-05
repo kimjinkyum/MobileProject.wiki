@@ -8,8 +8,8 @@
 
 ####  2) Main 
 * After user login, this UI appear.
-* User can `make diary` by pushing add button which is located at bottom. 
-* User can `edit diary` name or delete by pushing edit button which is located at top on the right side
+* User can `make diary` by pressing add button which is located at bottom. 
+* User can `edit diary` name or delete by pressing edit button which is located at top on the right side
 
 <img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="40%" width="40%"><br><br>
 
@@ -27,13 +27,15 @@ Using this pin number user can _connect other user_ <br><br>
 <img id="done" src="https://user-images.githubusercontent.com/44569994/55575732-93c70180-574a-11e9-8c71-a96a1bea3a0c.png" height="40%" width="40%"><br><br>
 #### Edit diary 
 
-* User can `delete diary` by pushing delete button
-* User can `edit diary name` by pushing edit button
-* User can `finish editing` by pushing confirm button
+* User can `delete diary` by pressing delete button
+* User can `edit diary name` by pressing edit button
+* User can `finish editing` by pressing confirm button
 
 <img id="edit" src="https://user-images.githubusercontent.com/44569994/55553152-65313280-571a-11e9-9fd9-b4eafb27ed77.png" height="40%" width="40%"><br><br>
 
 ####  3) Use diary
+
+* User can `make diary` by pressing + button
 <img id="add diary" src="https://user-images.githubusercontent.com/44569994/55640124-f204ea80-5805-11e9-88d9-acc7cea5f0f7.png" width="40%" height="40%">
 <img id="take photo" src="https://user-images.githubusercontent.com/44569994/55640306-4ad48300-5806-11e9-8ee5-712b747c453e.png" width="40%" height="40%">
 <img id="show" src="https://user-images.githubusercontent.com/44569994/55640434-88d1a700-5806-11e9-9b6e-0a869a534f0c.png" width="40%" height="40%">
