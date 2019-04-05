@@ -19,8 +19,7 @@ This program also helps you to easily write your diary by _automatically gatheri
 * People who want to organize their memory on a map.
 ## 5. [Content](https://github.com/kimjinkyum/MobileProejct/wiki/Content#content)
 Click Content if you want to see more 
-## 6. Key features
-
+## 6. [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Key-feature)
 
 ## 7. Required technology for implementation
 1. Android programming using Java programming language
