@@ -49,6 +49,7 @@ Using this pin number user can _connect other user_ <br><br>
 
 <img id="show" src="https://user-images.githubusercontent.com/44569994/55640434-88d1a700-5806-11e9-9b6e-0a869a534f0c.png" width="40%" height="40%"><br><br>
 #### Show map 
-<br>
+<br><br>
+<img id="show map" src="https://user-images.githubusercontent.com/44596066/55642284-05668480-580b-11e9-8e53-0093f099ca42.png" width="40%" height=40%"><br><br>
 <img id="map" src="https://user-images.githubusercontent.com/44569994/55605406-5b0d4380-57af-11e9-827e-5569fe61061c.png" width="40%" height="40%">
 
