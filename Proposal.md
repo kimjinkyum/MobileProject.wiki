@@ -18,7 +18,7 @@ This program also helps you to easily write your diary by automatically gatherin
 ## 5. [Content](https://github.com/kimjinkyum/MobileProejct/wiki/Content#content)
 Click Content if you want see more 
 ## 6. Key features
-<img id="key features" src="https://user-images.githubusercontent.com/44569994/55636518-fc22eb00-57fd-11e9-9b05-1113909fc859.png" width="80%">
+<img id="key features" src="https://user-images.githubusercontent.com/44569994/55639154-af421300-5803-11e9-8ce3-4b2aed467147.png" width="80%">
 <br><br>
 
 ***
