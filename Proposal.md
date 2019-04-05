@@ -2,6 +2,8 @@
 
 ## 1. The title
 
+REMEBER US
+
 ## 2. Member information & Role
 <img id= "member role" src="https://user-images.githubusercontent.com/44569994/55574816-477ac200-5748-11e9-983c-de759449adc3.png" width="80%">
 
