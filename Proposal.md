@@ -27,8 +27,4 @@ Click Content if you want to see more
 
 
 ## 8. Timeline
-* 4/8~4/19 UI 설계와 DB 작업
-* 4/20~4/26 중간고사
-* 4/27~5/17 네트워크/UI/기능 구현
-* 5/18~5/26 테스트/디버깅
-* 5/27~6/2 최종발표 준비
+![TimeLine](https://user-images.githubusercontent.com/43871679/55672016-0b269d80-58d1-11e9-8c1d-d622f3d8a8f7.PNG)
