@@ -10,7 +10,7 @@ width="80%">
 Our application can save, share pictures and diary. 
 <br>You can keep them as _private ones_, or _share them with other people_.  
 <br>
-And diary works with a map, making you _easily scan where_ you have been before and what happened.  
+Diary works with a map, making you _easily scan where_ you have been before and what happened.  
 This program also helps you to easily write your diary by _automatically gathering metadata_ from the pictures.  
 
 ## 4. Target
@@ -18,7 +18,6 @@ This program also helps you to easily write your diary by _automatically gatheri
 * People who want to keep or share their memory in diary and pictures.
 * People who want to organize their memory on a map.
 ## 5. [Content](https://github.com/kimjinkyum/MobileProejct/wiki/Content#content)
-Click Content if you want to see more 
 ## 6. [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Key-feature)
 
 ## 7. [Required technology for implementation](https://github.com/kimjinkyum/MobileProject/wiki/Required-technology)
