@@ -10,7 +10,7 @@ Click where you go to section.<br>
 
 [3) Use diary](https://github.com/kimjinkyum/MobileProject/wiki/Content#3-use-diary)<br>
 
-[3) show map](https://github.com/kimjinkyum/MobileProject/wiki/Content#4-show-map)<br>
+[4) Show map](https://github.com/kimjinkyum/MobileProject/wiki/Content#4-show-map)<br>
 ***
 
 
