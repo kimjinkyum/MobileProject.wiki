@@ -1,6 +1,8 @@
 
 ### Content
-Click if you go to section.<br>
+
+Click where you go to section.<br>
+
 
 [1) Register](https://github.com/kimjinkyum/MobileProject/wiki/Content#1-register)<br>
 
@@ -8,6 +10,7 @@ Click if you go to section.<br>
 
 [3) Use diary](https://github.com/kimjinkyum/MobileProject/wiki/Content#3-use-diary)<br>
 
+[3) show map](https://github.com/kimjinkyum/MobileProject/wiki/Content#4-show-map)<br>
 ***
 
 
