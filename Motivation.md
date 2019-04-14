@@ -12,5 +12,5 @@ we did survey 85 people.<br><br>
 <br><br><br>
 <img src="https://user-images.githubusercontent.com/44569994/56093221-c322fe80-5f00-11e9-91ac-cfbbd0bfe13f.png" >
 <br><br><br>
-<img src="https://user-images.githubusercontent.com/44569994/56093247-f6658d80-5f00-11e9-9980-9f4661582250.png" >
+<img src="https://user-images.githubusercontent.com/44569994/56093247-f6658d80-5f00-11e9-9980-9f4661582250.png" width="120%"  height="120%" >
 
