@@ -10,7 +10,7 @@
 we did survey 85 people.<br><br>
 <img src="https://user-images.githubusercontent.com/44569994/56093206-9242c980-5f00-11e9-9eb2-c3dd4cd9fe89.png" width="65%" height="65%">
 <br><br><br>
-<img src="https://user-images.githubusercontent.com/44569994/56093221-c322fe80-5f00-11e9-91ac-cfbbd0bfe13f.png" width="90%" height="65%">
+<img src="https://user-images.githubusercontent.com/44569994/56093221-c322fe80-5f00-11e9-91ac-cfbbd0bfe13f.png" >
 <br><br><br>
-<img src="https://user-images.githubusercontent.com/44569994/56093247-f6658d80-5f00-11e9-9980-9f4661582250.png" width="100%" height="85%">
+<img src="https://user-images.githubusercontent.com/44569994/56093247-f6658d80-5f00-11e9-9980-9f4661582250.png" >
 
