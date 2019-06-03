@@ -4,13 +4,13 @@
 Click where you go to section.<br>
 
 
-[1) Register](https://github.com/kimjinkyum/MobileProject/wiki/Final Content#1-register)<br>
+[1) Register](https://github.com/kimjinkyum/MobileProject/wiki/Final-Content#1-register)<br>
 
-[2) Make diary](https://github.com/kimjinkyum/MobileProject/wiki/Content#2-make-diary)<br>
+[2) Make diary](https://github.com/kimjinkyum/MobileProject/wiki/Final-Content#2-make-diary)<br>
 
-[3) Use diary](https://github.com/kimjinkyum/MobileProject/wiki/Content#3-use-diary)<br>
+[3) Use diary](https://github.com/kimjinkyum/MobileProject/wiki/Final-Content#3-use-diary)<br>
 
-[4) Show map](https://github.com/kimjinkyum/MobileProject/wiki/Content#4-show-map)<br>
+[4) Show map](https://github.com/kimjinkyum/MobileProject/wiki/Final-Content#4-show-map)<br>
 ***
 
 
