@@ -7,8 +7,8 @@
 1. Firebase Storage & Firbase real-time DB
 <br>: for store user information (ID, PW, diary, authority, photo information, etc) and for interaction
 <br><br>
-2. Exhautive defensive coding
-<br>: ?????????????<br><br> 
+2. Exhaustive defensive coding
+<br>: every exception user input(not writing input, invalid input) are handled to prevent error<br><br> 
 3. Android SDK components
 <br>: for UI of the program <br><br>
 4. Google Maps
