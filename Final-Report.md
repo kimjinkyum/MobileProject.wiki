@@ -11,11 +11,10 @@ width="80%">
 ## 4. Brief description
 **Save and share precious memories with your people!**
 
-Our application can save, share pictures and diary. 
-<br>You can keep them as _private ones_, or _share them with other people_.  
-<br>
-Diary works with a map, making you _easily scan where_ you have been before and what happened.  
-This program also helps you to easily write your diary by _automatically gathering metadata_ from the pictures.
+* Our application can save, share pictures and diary. 
+* You can keep them as _private ones_, or _share them with other people_.  
+* Diary works with a map, making you _easily scan where_ you have been before and what happened.  
+* This program also helps you to easily write your diary by _automatically gathering metadata_ from the pictures.
 
 
 ## 5. Target
