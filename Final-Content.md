@@ -45,7 +45,7 @@ Click where you go to section.<br>
 <br><br>
 <img id="done" src="https://user-images.githubusercontent.com/44570226/58770081-b741e780-85e7-11e9-9d9a-2d77cbb245dc.jpg" height="400" width="200"><br><br>
 
-*Then share this pin number to friends
+* Then share this pin number to friends
 <br><br>
 <img id="done" src="https://user-images.githubusercontent.com/44570226/58769491-a6db3e00-85e2-11e9-83f3-0e4ec432ce67.jpg" height="400" width="200"><br><br>
 
@@ -72,10 +72,18 @@ Click where you go to section.<br>
 But if photo doesn't have metadata then user enter address
 <br><br>
 <img id="take photo" src="https://user-images.githubusercontent.com/44570226/58769496-afcc0f80-85e2-11e9-8d52-2dabc6ab2312.jpg" width="200" height="400">
+<br><br>
 * Then memory create
 <br><br>
 <img id="take photo" src="https://user-images.githubusercontent.com/44570226/58769497-b3f82d00-85e2-11e9-8bf2-75489d0c1dfa.jpg" width="200" height="400"><br><br>
 <br><br>
+
+* User can `edit memory` by long click each of section(title, content, photo) then click edit button
+<img id="take photo" src="https://user-images.githubusercontent.com/44570226/58769498-b8244a80-85e2-11e9-9109-4b4517bd77df.jpg" width="200" height="400"><br><br>
+<br><br>
+
+* User can `delete memory` by click delete button
+
 
 ####  4) Show map
 
