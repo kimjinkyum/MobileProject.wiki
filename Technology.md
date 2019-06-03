@@ -5,15 +5,15 @@
 ***
 
 1. Firebase Storage & Firbase real-time DB
-<br>: for store user information (ID, PW, diary, authority, photo information, etc) and for interaction
+<br>: for storing user information (ID, PW, diary, authorization, photo information, etc) and for interaction
 <br><br>
 2. Exhaustive defensive coding
-<br>: every exception user input(not writing input, invalid input) are handled to prevent error<br><br> 
+<br>: every exceptive user input(input not written, invalid input) are handled to prevent error<br><br> 
 3. Android SDK components
 <br>: for UI of the program <br><br>
-4. Google Maps
-<br>: for show Map and mark location<br><br>
-5. Geocoding class
-<br>: get address infromation by using latitude, longitude data<br><br>
-6. EXIF
-<br>: get EXIF information(date, latitude, longitude) on photo using ExifInterface class.
+4. Google Maps Map
+<br>: for showing Map and location marker<br><br>
+5. Google Maps Geocoding class
+<br>: getting address information using latitude, longitude data<br><br>
+6. EXIF extraction
+<br>: extracting EXIF information(latitude, longitude) in photo using ExifInterface class.
