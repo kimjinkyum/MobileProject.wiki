@@ -7,4 +7,4 @@
 #### [Motivation](https://github.com/kimjinkyum/MobileProject/wiki/Final-Motivation)
 #### [Content](https://github.com/kimjinkyum/MobileProject/wiki/Final-Content)
 #### [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Final-Key-features)
-#### [Required technology]
+#### [Technology](https://github.com/kimjinkyum/MobileProject/wiki/Technology)
