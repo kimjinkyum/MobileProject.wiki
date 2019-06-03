@@ -6,7 +6,7 @@ width="80%">
 ## 2. [Motivation](https://github.com/kimjinkyum/MobileProject/wiki/Final-Motivation)
 
 ## 3. Member information & Role
-<img id= "https://user-images.githubusercontent.com/43871679/58775889-b5d1e880-8602-11e9-8251-89b1af8f517c.PNG" width="80%">
+![member info](https://user-images.githubusercontent.com/43871679/58775889-b5d1e880-8602-11e9-8251-89b1af8f517c.PNG)
 
 ## 4. Brief description
 **Save and share precious memories with your people!**
