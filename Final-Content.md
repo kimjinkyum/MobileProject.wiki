@@ -75,25 +75,24 @@ But if photo doesn't have metadata then user enter address
 <br><br>
 * Then memory create
 <br><br>
-<img id="take photo" src="https://user-images.githubusercontent.com/44570226/58769497-b3f82d00-85e2-11e9-8bf2-75489d0c1dfa.jpg" width="200" height="400"><br><br>
-<br><br>
-
-* User can `edit memory` by long click each of section(title, content, photo) then click edit button
 <img id="take photo" src="https://user-images.githubusercontent.com/44570226/58769498-b8244a80-85e2-11e9-9109-4b4517bd77df.jpg" width="200" height="400"><br><br>
 <br><br>
 
-* User can `delete memory` by click delete button
+* User can `edit memory` by long click each of section(title, content, photo) then click edit button
 
+
+* User can `delete memory` by click delete button
+<br><br>
+<img id="take photo" src="https://user-images.githubusercontent.com/44570226/58769499-b9557780-85e2-11e9-8c5c-9ba058d9ab07.jpg" width="200" height="400"><br><br>
+<br><br>
 
 ####  4) Show map
 
-* User can `show map` by pressing 'airplane' button
+* User can `show map` by pressing 'map' button
 
-<img id="show map" src="https://user-images.githubusercontent.com/44596066/55642614-eddbcb80-580b-11e9-8650-2db954983ee7.png" width="40%" height="40%"><br><br>
+<img id="show map" src="https://user-images.githubusercontent.com/44570226/58769500-bb1f3b00-85e2-11e9-9acc-45a9944e5704.jpg" width="200" height="400"><br><br>
 
 * It will get the information from the photo and the location will appear on the map
 * If you click the area, you can see the picture
-
-
-<img id="map" src="https://user-images.githubusercontent.com/44569994/55605406-5b0d4380-57af-11e9-827e-5569fe61061c.png" width="40%" height="40%">
+<img id="map" src="https://user-images.githubusercontent.com/44570226/58769504-bc506800-85e2-11e9-9386-0eb0b5b3579f.jpg" width="400" height="200">
 
