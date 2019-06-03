@@ -3,7 +3,7 @@
 <img id="Title" src="https://user-images.githubusercontent.com/44569994/58769075-36322280-85de-11e9-9107-cfec7179d702.jpg"
 width="80%">
 
-## 2. [Motivation](https://github.com/kimjinkyum/MobileProject/wiki/Motivation#motivation)
+## 2. [Motivation](https://github.com/kimjinkyum/MobileProject/wiki/Final-Motivation)
 
 ## 3. Member information & Role
 <img id= "member role" src="https://user-images.githubusercontent.com/44569994/55574816-477ac200-5748-11e9-983c-de759449adc3.png" width="80%">
