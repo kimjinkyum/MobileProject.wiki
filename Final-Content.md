@@ -94,5 +94,5 @@ But if photo doesn't have metadata then user enter address
 
 * It will get the information from the photo and the location will appear on the map
 * If you click the area, you can see the picture
-<img id="map" src="https://user-images.githubusercontent.com/44570226/58769504-bc506800-85e2-11e9-9386-0eb0b5b3579f.jpg" width="400" height="200">
+<img id="map" src="https://user-images.githubusercontent.com/44570226/58769504-bc506800-85e2-11e9-9386-0eb0b5b3579f.jpg" width="200" height="400">
 
