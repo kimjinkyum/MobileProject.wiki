@@ -4,7 +4,7 @@
 #### [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Key-feature)
 #### [Required technology](https://github.com/kimjinkyum/MobileProject/wiki/Required-technology)
 # [Final](https://github.com/kimjinkyum/MobileProject/wiki/Final-Report)
-#### [Motivation]
+#### [Motivation] (https://github.com/kimjinkyum/MobileProject/wiki/Final-Motivation)
 #### [Content]
 #### [Key feature]
 #### [Required technology]
