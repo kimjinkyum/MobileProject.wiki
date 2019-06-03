@@ -18,23 +18,28 @@ Click where you go to section.<br>
 
 * User must sign up to use this app.
 (register info: name, id, password)
-<img id="login form" src="https://user-images.githubusercontent.com/44569994/55551893-d7a01380-5716-11e9-949c-7fbd58aa3cf9.png" height="40%" width="40%" >
+<img id="register" src="https://user-images.githubusercontent.com/44570226/58769481-9925b880-85e2-11e9-9171-2fbc96211c1c.jpg" height="400" width="200" >
+
+<img id="register" src="https://user-images.githubusercontent.com/44570226/58769485-9fb43000-85e2-11e9-95bd-e967750e50ea.jpg" height="400" width="200" >
+
+* Login
+<img id="login" src="https://user-images.githubusercontent.com/44570226/58769484-9e830300-85e2-11e9-97dd-8cce54dd1398.jpg" height="400" width="200" >
+<img id="login" src="https://user-images.githubusercontent.com/44570226/58769483-9cb93f80-85e2-11e9-9d6b-bbf2b03bf9dd.jpg" height="400" width="200" >
+
 
 ####  2) Make diary 
 * After user login, this UI appear.
 * User can `make diary` by pressing add button which is located at bottom. 
-* User can `edit diary` name or delete by pressing edit button which is located at top on the right side
+* User can `search diary` by pressing search button which is located at top. 
+* User can ` delete diary` by pressing long click each of diary 
 
-<img id="main" src="https://user-images.githubusercontent.com/44569994/55551903-da026d80-5716-11e9-9625-9282fce2e5d3.png" height="40%" width="40%"><br><br>
+
+<img id="main" src="https://user-images.githubusercontent.com/44570226/58769486-a0e55d00-85e2-11e9-8427-f95c498ce9ab.jpg" height="400" width="200"><br><br>
 
 #### add diary 
-* user push add button, user _enter diary name_ and _select group or personal._
+* user push add button, user _enter diary name_ 
 <br><br>
-<img id=" make_diary album" src="https://user-images.githubusercontent.com/44569994/55575329-99701780-5749-11e9-8a8f-0d538f9a63c3.png" height="40%" width="40%"><br>
-
-* If user select group diary then _pin number_ show up.
-Using this pin number user can _connect other user_ <br><br>
-<img id="make_diary_gruop" src="https://user-images.githubusercontent.com/44569994/55575532-08e60700-574a-11e9-8bfc-0c65b9605f06.png" height="40%" width="40%"><br><br>
+<img id=" make_diary album" src="https://user-images.githubusercontent.com/44570226/58769489-a3e04d80-85e2-11e9-9fab-38b8547cca1b.jpg" height="400" width="200"><br>
 
 * Then diary album is done. 
 
