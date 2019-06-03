@@ -3,4 +3,4 @@
 #### [Content](https://github.com/kimjinkyum/MobileProejct/wiki/Content#content)
 #### [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Key-feature)
 #### [Required technology](https://github.com/kimjinkyum/MobileProject/wiki/Required-technology)
-# [Final](https://github.com/kimjinkyum/MobileProejct/wiki/Proposal)https://github.com/kimjinkyum/MobileProject/wiki/Final-Report)
+# [Final]()
