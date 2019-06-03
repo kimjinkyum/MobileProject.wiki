@@ -23,7 +23,7 @@ width="80%">
 * People who want to organize their memory on a map.
 * People want to manage their memories easily
 
-## 6. [Content](https://github.com/kimjinkyum/MobileProject/wiki/Final-Content/_edit)
+## 6. [Content](https://github.com/kimjinkyum/MobileProject/wiki/Final-Content)
 ## 7. [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Final-Key-features)
 
 ## 8. [Technology for implementation](https://github.com/kimjinkyum/MobileProject/wiki/Technology)
