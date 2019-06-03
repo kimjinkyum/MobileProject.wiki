@@ -26,5 +26,5 @@ width="80%">
 ## 6. [Content](https://github.com/kimjinkyum/MobileProject/wiki/Final-Content/_edit)
 ## 7. [Key feature](https://github.com/kimjinkyum/MobileProject/wiki/Final-Key-features)
 
-## 8. [Required technology for implementation](https://github.com/kimjinkyum/MobileProject/wiki/Required-technology)
+## 8. [Technology for implementation](https://github.com/kimjinkyum/MobileProject/wiki/Technology)
 
