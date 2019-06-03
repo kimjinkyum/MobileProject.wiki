@@ -1,6 +1,7 @@
 ## Technology
 
-<그림넣기>
+![abcpng](https://user-images.githubusercontent.com/44569994/58774693-abf9b680-85fd-11e9-9a01-a81dea73d149.png)
+
 ***
 
 1. Firebase Storage & Firbase real-time DB
